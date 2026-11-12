@@ -102,6 +102,31 @@ export const projects = [
     "orientation": "portrait"
   },
   {
+    "id": "slovo",
+    "title": "Слово: сканворды",
+    "description": "Сканворды с номерами без интернета: собирайте слова колесом из букв, открывайте одинаковые номера по всей сетке и проходите 500 уровней разной формы.",
+    "category": "games",
+    "tags": [
+      "Flutter",
+      "Сканворды",
+      "Офлайн"
+    ],
+    "status": "Сканворды",
+    "color": "#e8c46a",
+    "icon": "/rustore/slovo/icon.jpg",
+    "screenshots": [
+      "/rustore/slovo/1.jpg",
+      "/rustore/slovo/2.jpg",
+      "/rustore/slovo/3.jpg",
+      "/rustore/slovo/4.jpg"
+    ],
+    "platform": "Android · iOS",
+    "packageName": "com.codeafm.slovo",
+    "storeTitle": "Сканворды с номерами: Слово",
+    "storeUrl": "https://www.rustore.ru/catalog/app/com.codeafm.slovo",
+    "orientation": "portrait"
+  },
+  {
     "id": "merge-market",
     "title": "Merge Market",
     "description": "Объединяйте предметы, развивайте магазины и открывайте новые возможности своего игрового города.",

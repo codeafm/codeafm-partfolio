@@ -18,6 +18,8 @@ const legalPages = [
   { path: '/panda-mahjong/support', title: 'Panda Mahjong — Support | CodeAFM', description: 'Get help with Panda Mahjong on iPhone, iPad and Android. Contact CodeAFM about gameplay, saved progress, advertisements and technical problems.', lang: 'en' },
   { path: '/merge-market/privacy', title: 'Merge Market — Политика конфиденциальности | CodeAFM', description: 'Политика конфиденциальности Merge Market для Android и iOS: прогресс на устройстве, аналитика Firebase, уведомления, реклама Яндекса и ваши права.', lang: 'ru' },
   { path: '/merge-market/support', title: 'Merge Market — Поддержка игры | CodeAFM', description: 'Помощь с Merge Market: запуск игры, прогресс, уведомления, реклама и связь с разработчиком CodeAFM.', lang: 'ru' },
+  { path: '/slovo/privacy', title: 'Слово: сканворды — Политика конфиденциальности | CodeAFM', description: 'Политика конфиденциальности игры «Слово: сканворды» для Android и iOS: прогресс на устройстве, Firebase Analytics, уведомления, реклама Яндекса, ATT на iPhone.', lang: 'ru' },
+  { path: '/slovo/support', title: 'Слово: сканворды — Поддержка игры | CodeAFM', description: 'Помощь с игрой «Слово: сканворды без интернета»: как играть, подсказки, прогресс на устройстве, уведомления и связь с разработчиком CodeAFM.', lang: 'ru' },
 ];
 export const projectPath = project => `/projects/${project.id}`;
 export function normalizePath(path = '/') {
