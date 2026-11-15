@@ -7,8 +7,8 @@ function BusBuddiesPage({ title, children }) {
   return <main className="legal-page" lang="en"><div className="legal-container">
     <a className="back-link" href="/">← Back to CodeAFM</a>
     <header className="legal-header">
-      <img src="/icons/busbuddies.png" alt="Bus Buddies: All Aboard" className="legal-app-icon" width="74" height="74" />
-      <div><p className="eyebrow">Bus Buddies: All Aboard · CodeAFM</p><h1>{title}</h1></div>
+      <img src="/icons/busbuddies.png" alt="Bus Buddies: Station Rush" className="legal-app-icon" width="74" height="74" />
+      <div><p className="eyebrow">Bus Buddies: Station Rush · CodeAFM</p><h1>{title}</h1></div>
     </header>
     {children}
     <footer className="legal-footer">© {new Date().getFullYear()} CodeAFM.</footer>
@@ -17,7 +17,7 @@ function BusBuddiesPage({ title, children }) {
 
 export function BusBuddiesSupport() {
   return <BusBuddiesPage title="Support">
-    <p className="updated">Bus Buddies: All Aboard — help and contact · <a href="#ru">На русском</a></p>
+    <p className="updated">Bus Buddies: Station Rush — help and contact · <a href="#ru">На русском</a></p>
     <section><h2>Contact the developer</h2>
       <p>Need help with Bus Buddies, or want to report a problem? Email CodeAFM. Include your device model, operating system, app version, level number and a description of what happened.</p>
       <a className="legal-button" href={`mailto:${email}?subject=Bus%20Buddies%20Support`}>Email {email}</a>
@@ -50,7 +50,7 @@ export function BusBuddiesSupport() {
 export function BusBuddiesPrivacy() {
   return <BusBuddiesPage title="Privacy Policy">
     <p className="updated">Last updated: November 15, 2026 · <a href="#ru">На русском</a></p>
-    <section><h2>1. About this policy</h2><p>CodeAFM develops the game Bus Buddies: All Aboard for iOS and Android (on Android it is published in RuStore as «Пробка на парковке: Автобусы и Пассажиры»). This policy describes game progress, analytics, notifications, advertising and support requests. Contact: <a href={`mailto:${email}`}>{email}</a>.</p></section>
+    <section><h2>1. About this policy</h2><p>CodeAFM develops the game Bus Buddies: Station Rush for iOS and Android (on Android it is published in RuStore as «Пробка на парковке: Автобусы и Пассажиры»). This policy describes game progress, analytics, notifications, advertising and support requests. Contact: <a href={`mailto:${email}`}>{email}</a>.</p></section>
     <section><h2>2. Progress and settings</h2><p>Completed levels, coins, boosters and settings are stored on your device. No registration is required; there is no account and no cloud sync. Deleting the game or clearing its data may remove this information; backups depend on your system settings.</p></section>
     <section><h2>3. Analytics</h2><p>The Android version uses Google Firebase Analytics to understand which levels are too hard and where errors happen. The service receives an installation identifier, device model, system version, language, approximate country and game events (for example a completed level or an ad view). The iOS version does not include Firebase. We never send your name, phone number or email address to analytics.</p>
       <a className="legal-secondary-link" href="https://firebase.google.com/support/privacy">Privacy and security in Firebase</a>
@@ -73,7 +73,7 @@ export function BusBuddiesPrivacy() {
     </section>
 
     <section id="ru" lang="ru"><h2>Политика конфиденциальности — на русском</h2>
-      <p>CodeAFM разрабатывает игру Bus Buddies: Все на борту для iOS и Android (в RuStore — «Пробка на парковке: Автобусы и Пассажиры»). Связь: <a href={`mailto:${email}`}>{email}</a>.</p>
+      <p>CodeAFM разрабатывает игру Bus Buddies: Остановка для iOS и Android (в RuStore — «Пробка на парковке: Автобусы и Пассажиры»). Связь: <a href={`mailto:${email}`}>{email}</a>.</p>
       <div className="faq-item"><h3>Прогресс и настройки</h3><p>Пройденные уровни, монеты, бустеры и настройки хранятся на вашем устройстве. Регистрация не нужна, аккаунта и облачной синхронизации нет. Удаление игры или очистка её данных может удалить эту информацию.</p></div>
       <div className="faq-item"><h3>Аналитика</h3><p>Версия для Android использует Google Firebase Analytics, чтобы понимать, какие уровни слишком сложные и где возникают ошибки: идентификатор установки, модель устройства, версия системы, язык, приблизительная страна и игровые события. В версии для iOS Firebase нет. Мы не передаём в аналитику имя, телефон или адрес электронной почты.</p></div>
       <div className="faq-item"><h3>Уведомления</h3><p>С вашего разрешения игра показывает напоминания. Они планируются на самом устройстве; сервер уведомлений не используется, токен уведомлений не собирается. Выключаются в настройках устройства.</p></div>
