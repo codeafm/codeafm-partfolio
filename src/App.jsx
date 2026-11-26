@@ -7,6 +7,7 @@ import { BubblePopPrivacy, BubblePopSupport } from './BubblePop';
 import { PandaMahjongPrivacy, PandaMahjongSupport } from './PandaMahjong';
 import { MergeMarketPrivacy, MergeMarketSupport } from './MergeMarket';
 import { BusBuddiesPrivacy, BusBuddiesSupport } from './BusBuddies';
+import { ShadowCatPrivacy, ShadowCatSupport } from './ShadowCat';
 import { SlovoPrivacy, SlovoSupport } from './Slovo';
 import { PullRescuePrivacy, PullRescueSupport } from './PullRescue';
 import ProjectRequest from './components/ProjectRequest';
@@ -206,6 +207,8 @@ export default function App({ pathname = '/' }) {
   if (path === '/panda-mahjong/support') return <PandaMahjongSupport />;
   if (path === '/bus-buddies/privacy') return <BusBuddiesPrivacy />;
   if (path === '/bus-buddies/support') return <BusBuddiesSupport />;
+  if (path === '/shadow-cat/privacy') return <ShadowCatPrivacy />;
+  if (path === '/shadow-cat/support') return <ShadowCatSupport />;
   if (path === '/merge-market/privacy') return <MergeMarketPrivacy />;
   if (path === '/merge-market/support') return <MergeMarketSupport />;
   if (path === '/slovo/privacy') return <SlovoPrivacy />;
