@@ -125,45 +125,6 @@
         "height": 512
       }
     },
-    "com.fizbit.taskgram": {
-      "id": "taskgram",
-      "packageName": "com.fizbit.taskgram",
-      "title": "Task Gram — Задания за деньги без вложений",
-      "storeUrl": "https://www.rustore.ru/catalog/app/com.fizbit.taskgram",
-      "checkedAt": "2026-10-07T17:05:33.777Z",
-      "screenshots": [
-        {
-          "source": "https://static.rustore.ru/2026/9/26/fb/apk/2063646659/content/SCREENSHOT/842b3d6c-d2b6-47f9-b786-091715de3227.png",
-          "path": "/rustore/taskgram/1.webp",
-          "width": 941,
-          "height": 1672
-        },
-        {
-          "source": "https://static.rustore.ru/2026/9/26/f5/apk/2063646659/content/SCREENSHOT/d5b3f7bc-751f-48c5-b1df-d620bbc10687.png",
-          "path": "/rustore/taskgram/2.webp",
-          "width": 941,
-          "height": 1672
-        },
-        {
-          "source": "https://static.rustore.ru/2026/9/26/82/apk/2063646659/content/SCREENSHOT/2d102cdf-2aad-4158-83d5-b478caa7c1ae.png",
-          "path": "/rustore/taskgram/3.webp",
-          "width": 941,
-          "height": 1672
-        },
-        {
-          "source": "https://static.rustore.ru/2026/9/26/16/apk/2063646659/content/SCREENSHOT/feeac079-19e7-45a3-a1fb-073f7fce6a7e.png",
-          "path": "/rustore/taskgram/4.webp",
-          "width": 941,
-          "height": 1672
-        }
-      ],
-      "icon": {
-        "source": "https://static.rustore.ru/2026/9/26/57/apk/2063646659/content/ICON/976ba619-d2a9-47d0-9e79-97b7ee738808.jpg",
-        "path": "/rustore/taskgram/icon.webp",
-        "width": 512,
-        "height": 512
-      }
-    },
     "com.codeafm.iqtest": {
       "id": "iq-test",
       "packageName": "com.codeafm.iqtest",

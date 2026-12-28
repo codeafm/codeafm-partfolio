@@ -152,31 +152,6 @@ export const projects = [
     "orientation": "portrait"
   },
   {
-    "id": "taskgram",
-    "title": "TaskGram",
-    "description": "Приложение с заданиями, вознаграждениями, историей операций и системой вывода средств.",
-    "category": "apps",
-    "platform": "Android",
-    "icon": "/rustore/taskgram/icon.webp",
-    "screenshots": [
-      "/rustore/taskgram/1.webp",
-      "/rustore/taskgram/2.webp",
-      "/rustore/taskgram/3.webp",
-      "/rustore/taskgram/4.webp"
-    ],
-    "tags": [
-      "Android",
-      "Firebase",
-      "Задания"
-    ],
-    "status": "Мобильное приложение",
-    "color": "#a691e7",
-    "packageName": "com.fizbit.taskgram",
-    "storeTitle": "Task Gram — Задания за деньги без вложений",
-    "storeUrl": "https://www.rustore.ru/catalog/app/com.fizbit.taskgram",
-    "orientation": "portrait"
-  },
-  {
     "id": "lift-tj",
     "title": "Lift TJ",
     "description": "Сайт компании по продаже и обслуживанию лифтов: услуги, выполненные работы и обращение за расчётом.",

@@ -3,7 +3,7 @@ import './ProductStage.css';
 
 const views = [
   { id: 'web', label: 'Сайты', project: 'tojmarket', second: 'tojmarket', detail: 'Маркетплейс с характером', caption: 'Большие идеи. На любом экране.' },
-  { id: 'apps', label: 'Приложения', project: 'taskgram', second: 'pdf-scanner', detail: 'Продукты на каждый день', caption: 'Всегда под рукой.' },
+  { id: 'apps', label: 'Приложения', project: 'pdf-scanner', second: 'iq-test', detail: 'Продукты на каждый день', caption: 'Всегда под рукой.' },
   { id: 'games', label: 'Игры', project: 'last-tower', second: 'sweet-candy', detail: 'Миры, в которые хочется вернуться', caption: 'Ещё один уровень?' },
 ];
 function Arrow() {
