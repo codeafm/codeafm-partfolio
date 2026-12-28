@@ -10,6 +10,7 @@ import { BusBuddiesPrivacy, BusBuddiesSupport } from './BusBuddies';
 import { ShadowCatPrivacy, ShadowCatSupport } from './ShadowCat';
 import { DurakPrivacy, DurakSupport } from './Durak';
 import { IceCreamPrivacy, IceCreamSupport } from './IceCream';
+import { TidyPrivacy, TidyPrivacyEn, TidySupport, TidySupportEn } from './TidyWhiskers';
 import { SlovoPrivacy, SlovoSupport } from './Slovo';
 import { PullRescuePrivacy, PullRescueSupport } from './PullRescue';
 import ProjectRequest from './components/ProjectRequest';
@@ -217,6 +218,10 @@ export default function App({ pathname = '/' }) {
   if (path === '/merge-market/support') return <MergeMarketSupport />;
   if (path === '/ice-cream-sort/privacy') return <IceCreamPrivacy />;
   if (path === '/ice-cream-sort/support') return <IceCreamSupport />;
+  if (path === '/tidy-whiskers/privacy') return <TidyPrivacy />;
+  if (path === '/tidy-whiskers/privacy/en') return <TidyPrivacyEn />;
+  if (path === '/tidy-whiskers/support') return <TidySupport />;
+  if (path === '/tidy-whiskers/support/en') return <TidySupportEn />;
   if (path === '/slovo/privacy') return <SlovoPrivacy />;
   if (path === '/slovo/support') return <SlovoSupport />;
   if (path === '/pull-rescue/privacy') return <PullRescuePrivacy />;
